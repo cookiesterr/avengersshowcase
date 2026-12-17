@@ -2,7 +2,7 @@
 
 An interactive, avengers movies carousel built with vanilla HTML, CSS, and JavaScript.
 
-**Live Demo:** [View the project live](https://cookiesterr.github.io/avengerscarousel/)
+**Live Demo:** [View the project live](https://cookiesterr.github.io/avengersshowcase/)
 
 ## Features
 
