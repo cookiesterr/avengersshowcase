@@ -2,7 +2,7 @@ let nextDom = document.getElementById("next");
 let prevDom = document.getElementById("prev");
 
 let carouselDom = document.querySelector(".carousel");
-let SliderDom = carouselDom.querySelector(".carousel .list");
+let SliderDom = carouselDom.querySelector(".list");
 let thumbnailBorderDom = document.querySelector(".carousel .thumbnail");
 let thumbnailItemsDom = thumbnailBorderDom.querySelectorAll(".item");
 let timeDom = document.querySelector(".carousel .time");
@@ -20,13 +20,12 @@ prevDom.onclick = function () {
 
 let runTimeOut;
 function showSlider(type) {
-  let SliderItemsDom = SliderDom.querySelectorAll(".carousel .list .item");
-  let thumbnailItemsDom = document.querySelectorAll(
-    ".carousel .thumbnail .item",
-  );
+  let SliderItemsDom = SliderDom.querySelectorAll(".item");
+  let thumbnailItemsDom = thumbnailBorderDom.querySelectorAll(".item");
 
   if (type === "next") {
-    SliderDom.appendChild(thumbnailItemsDom[0]);
+    SliderDom.appendChild(SliderItemsDom[0]);
+    thumbnailBorderDom.appendChild(thumbnailItemsDom[0]);
     carouselDom.classList.add("next");
   } else {
     SliderDom.prepend(SliderItemsDom[SliderItemsDom.length - 1]);
